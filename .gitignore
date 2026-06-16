@@ -1,0 +1,38 @@
+# ──────────────────────────────────────────────
+# Easy Training Management — .gitignore
+# Tells Git which files/folders NOT to track.
+# ──────────────────────────────────────────────
+
+# macOS system files (invisible files macOS creates everywhere)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE / Editor files (your personal editor config — not part of the project)
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# PHP Composer (third-party libraries — fetched fresh, not committed)
+vendor/
+composer.lock
+
+# Node / NPM (build tools — if we add them later)
+node_modules/
+package-lock.json
+npm-debug.log*
+
+# WordPress-specific (never commit these)
+wp-config.php
+wp-content/uploads/
+*.log
+
+# Plugin build artifacts (zip packages we generate)
+*.zip
+dist/
+build/
